@@ -9,7 +9,7 @@ from reportlab.pdfgen import canvas
 
 random.seed(7)
 OUT = Path("synthetic_docs")
-LABELS = ["Date of Birth:", "DOB:", "Birth date:"]
+LABELS = ["Date of Birth:", "Born on:", "Birth date:"]
 
 
 def page_lines(number, dob_line=None):

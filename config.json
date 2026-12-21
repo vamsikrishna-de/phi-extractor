@@ -2,7 +2,7 @@
   "field_name": "Date of Birth",
   "patterns": [
     "(?:Date of Birth|DOB|D\\.O\\.B\\.?)\\s*[:\\-]?\\s*(\\d{1,2}[/\\-.]\\d{1,2}[/\\-.]\\d{4})",
-    "(?:Birth ?date)\\s*[:\\-]?\\s*(\\d{1,2}[/\\-.]\\d{1,2}[/\\-.]\\d{4})"
+    "(?:Birth ?date|Born on)\\s*[:\\-]?\\s*(\\d{1,2}[/\\-.]\\d{1,2}[/\\-.]\\d{4})"
   ],
   "date_formats": ["%m/%d/%Y", "%m-%d-%Y", "%m.%d.%Y"],
   "min_text_chars": 30,
