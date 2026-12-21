@@ -1,0 +1,4 @@
+synthetic_docs/
+results.xlsx
+__pycache__/
+*.log
